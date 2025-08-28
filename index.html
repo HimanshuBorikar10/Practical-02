@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>This is a form</h2>
+        <form action="action_page" oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname">
+                <label for="mname">Middle Name</label>
+                <input type="text" id="mname" name="mname">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname">
+            </fieldset>
+            <hr>
+            <label for="year">Choose your Year</label>
+            <select id="year" name="Year" size="3" multiple>
+                <option value="first" selected>First</option>
+                <option value="second">Second</option>
+                <option value="third">Third</option>
+                <option value="final">Final</option>
+            </select>
+            <hr>
+            <p>Select your gender</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <hr>
+            <h2>Address</h2>
+            <textarea name="Address" rows="10" cols="30">Enter your address here</textarea>
+            <button type="button" onclick="alert('You have Clicked the button')">CLICK ME</button>
+            <hr>
+            <label for="clg_name">College Name</label>
+            <input list="clg_name_list", name="clg_name" id="clg_name">
+            <datalist id="clg_name_list">
+                <option value="ABC"></option>
+                <option value="PQR"></option>
+                <option value="XYZ"></option>
+            </datalist>
+            <hr>
+            <label for="a_range">Number 1 (Range):</label>
+            <input type="range" id="a" name="a" value="50">
+            <label for="b_number">Number 2:</label>
+            <input type="number" id="b" name="b" value="50">
+            <output name="x" for="a b"></output>
+            <hr>
+            <input type="submit" value="submit">
+        </form>
+    </body>
+</html>
